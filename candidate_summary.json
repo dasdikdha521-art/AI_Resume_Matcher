@@ -1,0 +1,26 @@
+{
+    "candidate_id": "CAND_0000001",
+    "name": "Ira Vora",
+    "title": "Backend Engineer",
+    "experience": 6.9,
+    "location": "Toronto",
+    "skills": [
+        "Tailwind",
+        "NLP",
+        "Image Classification",
+        "Fine-tuning LLMs",
+        "Weights & Biases",
+        "Speech Recognition",
+        "Photoshop",
+        "TTS",
+        "LoRA",
+        "Apache Beam",
+        "AWS",
+        "Flask",
+        "BentoML",
+        "Milvus",
+        "GANs",
+        "Statistical Modeling",
+        "GCP"
+    ]
+}
